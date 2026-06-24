@@ -1,4 +1,3 @@
-
 The command print followed by an open bracket and quotation marks is to make it possible to write some text of your choice, in between the quotation marks, you write what you want the text to be after you run it in a terminal. print("")
 
 print("Hello World, This Script Is Written By ZemrithSKS")
